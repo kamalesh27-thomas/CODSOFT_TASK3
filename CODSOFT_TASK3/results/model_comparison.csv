@@ -1,0 +1,4 @@
+model,cv_roc_auc
+Gradient Boosting,0.8637648679103543
+Random Forest,0.8547363504155792
+Logistic Regression,0.7623999576234458
